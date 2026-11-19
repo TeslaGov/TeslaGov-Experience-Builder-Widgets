@@ -1,0 +1,22 @@
+{
+  "name": "draw-tool",
+  "label": "Draw Tool",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.14.0",
+  "author": "Tesla Government Inc. GIS Team",
+  "description": "Draw and annotate the map: points, lines, polygons, rectangles, circles, and text labels, with color, line width, and fill opacity controls.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "properties": {
+    "hasMainClass": true,
+    "hasSettingPage": true
+  },
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 620,
+    "height": 112
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "timeField": "",
+  "reverse": false,
+  "stopGranularity": "week",
+  "filterMode": "window",
+  "playbackSpeedSeconds": 1,
+  "loop": false,
+  "filterEnabled": true,
+  "startPosition": "oldest",
+  "customStartDate": ""
+}

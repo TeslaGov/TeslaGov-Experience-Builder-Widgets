@@ -1,6 +1,14 @@
 # Tesla Government Inc. — Custom ArcGIS Experience Builder Widgets
 
-This repository contains custom widgets designed and built by the **Tesla Government Inc. GIS Team** for use in ArcGIS Experience Builder (ExB) applications. These widgets extend the capabilities of standard ArcGIS platforms with mission-focused tools for government and defense use cases.
+This repository contains custom widgets and installation guides from the **Tesla Government Inc. GIS Team** for ArcGIS Experience Builder (ExB) applications.
+
+## Widgets
+
+| Widget | Description | Package folder |
+|--------|-------------|----------------|
+| [Custom Timeline](Custom%20Timeline/README.md) | Scrub or play through dates to filter a feature layer | `custom-timeline/` |
+| [Draw Tool](Draw%20Tool/README.md) | Draw shapes and add text labels to a map | `draw-tool/` |
+| [MGRS Overlay](MGRS%20Overlay/README.md) | Display a labeled Military Grid Reference System grid on a map | `mgrs-overlay/` |
 
 ---
 
@@ -21,7 +29,7 @@ These widgets are installed as **custom widgets** in ArcGIS Experience Builder (
 ### Step 1 — Clone this repository
 
 ```bash
-git clone https://github.com/TeslaGovernmentInc/TeslaGovernment-xpb-widgets.git
+git clone https://github.com/TeslaGov/TeslaGovernment-xpb-widgets.git
 ```
 
 ---
@@ -34,7 +42,7 @@ Locate your ArcGIS Experience Builder installation directory. Inside it, navigat
 client/your-extensions/widgets/
 ```
 
-Copy the folder of whichever widget(s) you want to use into that directory:
+Copy the inner package folder listed in the widget table into that directory. The package folder contains `manifest.json`. For example, copy `Draw Tool/draw-tool/` so the installed manifest is at `client/your-extensions/widgets/draw-tool/manifest.json`.
 
 ```
 ArcGIS Experience Builder/

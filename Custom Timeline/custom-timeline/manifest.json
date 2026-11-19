@@ -1,0 +1,26 @@
+{
+  "name": "custom-timeline",
+  "label": "Custom Timeline",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.14.0",
+  "author": "Tesla Government Inc. GIS Team",
+  "description": "Custom scrubber-based timeline widget. Supports reverse (newest-first) playback, configurable stop spacing, and single-stop, cumulative, or moving-window filtering of a feature layer by date.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "properties": {
+    "hasMainClass": true,
+    "hasSettingPage": true
+  },
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 900,
+    "height": 130
+  },
+  "dataSourceJson": {
+    "type": "FEATURE_LAYER",
+    "requireSelectSingleDataSource": true
+  }
+}
