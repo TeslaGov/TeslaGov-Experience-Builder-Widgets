@@ -29,7 +29,7 @@ These widgets are installed as **custom widgets** in ArcGIS Experience Builder (
 ### Step 1 — Clone this repository
 
 ```bash
-git clone https://github.com/TeslaGov/TeslaGovernment-xpb-widgets.git
+git clone https://github.com/TeslaGov/TeslaGov-Experience-Builder-Widgets.git
 ```
 
 ---
